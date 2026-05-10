@@ -420,62 +420,62 @@ nums = [1, 2, 3, 4, 5]
 
 # marks = [45, 32, 78, 55, 20, 90, 41, 38]
 # passing_marks = [i for i in marks if i >= 40]
-# print(passing_marks)
+print(passing_marks)
 
-# nums = [1,2,3,4,5,6]
-# result = [0 if i%2==0 else i for i in nums]
-# print(result)
+nums = [1,2,3,4,5,6]
+result = [0 if i%2==0 else i for i in nums]
+print(result)
 
-# marks = [45, 32, 78, 55, 20, 90]
-# pass_fail= ["pass" if i>=40 else "fail" for i in marks]
-# print(pass_fail)
+marks = [45, 32, 78, 55, 20, 90]
+pass_fail= ["pass" if i>=40 else "fail" for i in marks]
+print(pass_fail)
 
-# prices = [100, 600, 1200, 800, 1800]
-# discounted_price = [i*.9 if i>500 else i for i in prices]
-# print(discounted_price)
+prices = [100, 600, 1200, 800, 1800]
+discounted_price = [i*.9 if i>500 else i for i in prices]
+print(discounted_price)
 
-# nested = [[1,2,3], [4,5,6], [7,8,9]]
-# # flat= [i for sublist in nested for i in sublist]
-# # print(flat)
-# even = [i for sublist in nested for i in sublist if i%2==0]
-# print(even)
+nested = [[1,2,3], [4,5,6], [7,8,9]]
+# flat= [i for sublist in nested for i in sublist]
+# print(flat)
+even = [i for sublist in nested for i in sublist if i%2==0]
+print(even)
 
-# nums = [1,2,3,4,5,6,7,8,9,10]
-# squares = [i**2 for i in nums if i%2==0]
-# print(squares)
+nums = [1,2,3,4,5,6,7,8,9,10]
+squares = [i**2 for i in nums if i%2==0]
+print(squares)
 
-# words = ["hello", "world", "python", "code", "list"]
-# words_len= [i for i in words if len(i)>4]
-# print(words_len)
+words = ["hello", "world", "python", "code", "list"]
+words_len= [i for i in words if len(i)>4]
+print(words_len)
 
-# names = ["vansh", "raj", "priya", "amit"]
-# list= [i.title() for i in names]
-# print(list)
-# nums = [1,2,3,4,5,6,7,8,9,10]
-# replace= ["fizz" if i%3==0 else i for i in nums]
-# print(replace)
+names = ["vansh", "raj", "priya", "amit"]
+list= [i.title() for i in names]
+print(list)
+nums = [1,2,3,4,5,6,7,8,9,10]
+replace= ["fizz" if i%3==0 else i for i in nums]
+print(replace)
 
 
-# temperatures = [38, 42, 35, 40, 28, 45]
-# weather = ["hot" if i>=40 else "normal" for i in temperatures]
-# print(weather)
+temperatures = [38, 42, 35, 40, 28, 45]
+weather = ["hot" if i>=40 else "normal" for i in temperatures]
+print(weather)
 
-# salaries = [25000, 45000, 82000, 60000, 15000, 75000]
-# tax= [i*.2 if i>50000 else i*.1 for i in salaries]
-# print(tax)
-# data = [[10,20,30], [40,50,60], [70,80,90]]
-# flatten_data = [i for sublist in data for i in sublist]
-# print(flatten_data)
+salaries = [25000, 45000, 82000, 60000, 15000, 75000]
+tax= [i*.2 if i>50000 else i*.1 for i in salaries]
+print(tax)
+data = [[10,20,30], [40,50,60], [70,80,90]]
+flatten_data = [i for sublist in data for i in sublist]
+print(flatten_data)
 
-# students = [["Vansh",85], ["Raj",32], ["Priya",78], ["Amit",25], ["Rohit",65]]
-# passed_students_names = [s[0] for s in students if s[1]>=40]
-# print(passed_students_names)
-# failed_students = [(s[0], s[1]) for s in students if s[1]<40]
-# print(failed_students)
+students = [["Vansh",85], ["Raj",32], ["Priya",78], ["Amit",25], ["Rohit",65]]
+passed_students_names = [s[0] for s in students if s[1]>=40]
+print(passed_students_names)
+failed_students = [(s[0], s[1]) for s in students if s[1]<40]
+print(failed_students)
 
-# data = [[1,2,3],[4,5,6],[7,8,9]]
-# flat_list = [i for sublist in data for i in sublist if i%3==0]
-# print(flat_list)
+data = [[1,2,3],[4,5,6],[7,8,9]]
+flat_list = [i for sublist in data for i in sublist if i%3==0]
+print(flat_list)
 
 flat_list = [i*j for i in range(1,6) for j in range(1,6)]
 print(flat_list)
