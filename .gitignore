@@ -1,3 +1,9 @@
 .claude/
 venv/
 GenAI_course_screenshot/
+Python_basics/sample_data/
+sample.txt
+samplle.txt
+Python_basics/__pycache__/
+Python_basics/api_log.txt
+GenAI_Roadmap.pdf

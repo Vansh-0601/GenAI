@@ -93,3 +93,7 @@
 # transactions = [200, 1500, 50, 3000, 800, 45, 2200]
 # greator_than_1000= filter(lambda t: t>1000, transactions)
 # print(list(greator_than_1000))
+
+
+from modules_and_packages import add
+print(add(5,3))
